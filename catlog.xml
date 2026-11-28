@@ -321,6 +321,9 @@
        <ass id="gasparzinho-e-wendy"/>
        <ass id="o-caminho-para-el-dorado-espelho"/>
        <ass id="rusty-o-grande-resgate"/>
+       <ass id="um-conto-de-natal"/>
+       <ass id="o-natal-do-riquinho"/>
+       <ass id="digimon-ao-redor-do-mundo"/>
     </block>
   </prog>
 
@@ -812,15 +815,18 @@
     <display-name lang="pt">Power Domingo: Merrick vs. Zen-Aku</display-name>
     <options>
       <show-series-title>yes</show-series-title>
-      <show-episode-title>yes</show-episode-title>
+      <show-episode-title>no</show-episode-title>
     </options>
     <desc lang="pt">Dia 30: Merrick terá que revolver seu passado.</desc>
     <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
     <color>rgb(255, 204, 153);</color>
     <icon src="https://static.wikia.nocookie.net/powerrangers/images/5/50/PRWF_Zen-Aku_returns_again.jpg/revision/latest?cb=20220525144849" />
     <file-prefix>powerdomingomerrickvszenaku</file-prefix>
     <length units="minutes">30</length>
-    <hour type="o" days="dom">150000</hour>
+    <hour type="o" days="dom">153000</hour>
     <block>
        <ass id="power-rangers-forca-animal" eps="S01E27"/>
     </block>
@@ -1619,6 +1625,67 @@
     <file-prefix>maratonamovilleeseusmisterios</file-prefix>
     <length units="minutes">60</length>
     <hour type="o" days="dom">073000</hour>
+  </prog>
+
+  <prog id="cartao-azul-da-amizade" onair="yes" repeat="1" type="event" start="20261130">
+    <display-name lang="pt">Cartão Azul da Amizade</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <desc lang="pt">Será que um cartão desenhado pode Digivolver?</desc>
+    <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A12</value>
+    </rating>
+    <color>rgb(255, 204, 153);</color>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSead_P_nUBzdIZT6opHSs_2duPcRnu6kZ8AJS0PDuOZ0unsba6s_3VUMwU&amp;s=10" />
+    <file-prefix>cartaoazuldaamizade</file-prefix>
+    <length units="minutes">30</length>
+    <hour type="o" days="seg">173000</hour>
+  </prog>
+
+  <prog id="um-conto-de-natal" onair="yes" repeat="1" start="20261224">
+    <display-name lang="pt">Um Conto de Natal</display-name>
+    <desc lang="pt">O que você faria se, em uma mesma noite, pudesse ver seus Natais passados, presentes e futuros?</desc>
+    <category lang="pt">Movie</category>
+    <rating system="CLASSIND">
+      <value>AL</value>
+    </rating>
+    <icon src="https://m.media-amazon.com/images/S/pv-target-images/61444368f2caa4672bdd2b0cda56474c2195e2d9b81da7e335f0be489f6e2888._SX1080_FMpng_.png" />
+    <file-prefix>umcontodenatal</file-prefix>
+    <length units="minutes">90</length>
+    <hour type="o" days="qui">190000</hour>
+  </prog>
+
+  <prog id="o-desejo-do-patinho-feio" onair="yes" repeat="1" start="20261225">
+    <display-name lang="pt">O Desejo Do Patinho Feio</display-name>
+    <desc lang="pt">O pequeno patinho Omar, que sofre rejeição por ser diferente e tem como desejo de Natal encontrar um lugar a que pertença e fazer amigos.</desc>
+    <category lang="pt">Movie</category>
+    <rating system="CLASSIND">
+      <value>AL</value>
+    </rating>
+    <icon src="https://m.media-amazon.com/images/S/pv-target-images/a22f7ad5ba2370284b43d3ef4b25593c96b238dbdafd0cb8ea51f8f00350681c.jpg" />
+    <file-prefix>odesejodopatinhofeio</file-prefix>
+    <length units="minutes">90</length>
+    <hour type="o" days="sex">190000</hour>
+  </prog>
+
+  <prog id="o-natal-do-riquinho" onair="yes" repeat="1" start="20261220">
+    <display-name lang="pt">O Natal do Riquinho</display-name>
+    <desc lang="pt">Coitado do Riquinho... fez um pedido de natal para uma máquina de lavar roupas e foi parar em um universo paralelo.</desc>
+    <category lang="pt">Movie</category>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMDk5NDc0ZWEtZDZmMC00YzVjLWI0YWQtMDBmM2RlMDkyNDk0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" />
+    <file-prefix>onataldoriquinho</file-prefix>
+    <length units="minutes">120</length>
+  </prog>
+
+  <prog id="digimon-ao-redor-do-mundo" onair="yes" repeat="1" start="20261227">
+    <display-name lang="pt">Digimon: Ao Redor do Mundo</display-name>
+    <desc lang="pt">Centenas de Digimons escaparam do Digimundo e invadiram o mundo real! Imperialdramon levará as Crianças Escolhidas a Nova York, México, Hong Kong, Paris, Moscou e Sydney para destruir as Torres de Poder e, assim, tentar voltar à normalidade... Será que eles conseguirão?</desc>
+    <category lang="pt">Movie</category>
+    <file-prefix>digimonaoredordomundo</file-prefix>
+    <length units="minutes">120</length>
   </prog>
 
   <programme progid="digimon">
@@ -5406,6 +5473,7 @@
 
   <programme progid="contos-da-cripta">
     <episode-num>S01E10</episode-num>
+    <sub-title>A Pata do Gorila</sub-title>
     <video-files>
       <file block="a">Contos-Cripta-01x10A.mp4</file>
       <file block="b">Contos-Cripta-01x10B.mp4</file>
@@ -5414,6 +5482,7 @@
 
   <programme progid="contos-da-cripta">
     <episode-num>S01E11</episode-num>
+    <sub-title>A Filha da Múmia</sub-title>
     <video-files>
       <file block="a">Contos-Cripta-01x11A.mp4</file>
       <file block="b">Contos-Cripta-01x11B.mp4</file>
@@ -5422,6 +5491,7 @@
 
   <programme progid="contos-da-cripta">
     <episode-num>S01E12</episode-num>
+    <sub-title>Motivos para o terror</sub-title>
     <video-files>
       <file block="a">Contos-Cripta-01x12A.mp4</file>
       <file block="b">Contos-Cripta-01x12B.mp4</file>
@@ -5624,6 +5694,7 @@
 
   <programme progid="the-tick">
     <episode-num>S01E10</episode-num>
+    <sub-title>O Tick vs Coco-Abacaxi</sub-title>
     <video-files>
       <file block="a">Tick-01x10A.mp4</file>
       <file block="b">Tick-01x10B.mp4</file>
@@ -5632,6 +5703,7 @@
 
   <programme progid="the-tick">
     <episode-num>S01E11</episode-num>
+    <sub-title>O Tick vs Os Homens Toupeiras</sub-title>
     <video-files>
       <file block="a">Tick-01x11A.mp4</file>
       <file block="b">Tick-01x11B.mp4</file>
@@ -5640,6 +5712,7 @@
 
   <programme progid="the-tick">
     <episode-num>S01E12</episode-num>
+    <sub-title>O Tick vs O Proto-Panhaço</sub-title>
     <video-files>
       <file block="a">Tick-01x12A.mp4</file>
       <file block="b">Tick-01x12B.mp4</file>
@@ -5648,6 +5721,7 @@
 
   <programme progid="the-tick">
     <episode-num>S01E13</episode-num>
+    <sub-title>O Tick vs. A conta bancaria de Arthur</sub-title>
     <video-files>
       <file block="a">Tick-01x13A.mp4</file>
       <file block="b">Tick-01x13B.mp4</file>
@@ -9554,7 +9628,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E04</episode-num>
-    <sub-title>Força máxima</sub-title>
+    <sub-title>Potencia máxima</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x04A.mp4</file>
       <file block="b">Shaman-King-01x04B.mp4</file>
@@ -9563,6 +9637,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E05</episode-num>
+    <sub-title>Uma xamã muito durona</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x05A.mp4</file>
       <file block="b">Shaman-King-01x05B.mp4</file>
@@ -9571,6 +9646,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E06</episode-num>
+    <sub-title>Mestre Kung-Fu</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x06A.mp4</file>
       <file block="b">Shaman-King-01x06B.mp4</file>
@@ -9579,6 +9655,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E07</episode-num>
+    <sub-title>A Fúria de Pyron</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x07A.mp4</file>
       <file block="b">Shaman-King-01x07B.mp4</file>
@@ -9587,6 +9664,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E08</episode-num>
+    <sub-title>A Vida de um Shaman</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x08A.mp4</file>
       <file block="b">Shaman-King-01x08B.mp4</file>
@@ -9595,6 +9673,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E09</episode-num>
+    <sub-title>O jovem que veio do norte</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x09A.mp4</file>
       <file block="b">Shaman-King-01x09B.mp4</file>
@@ -9603,6 +9682,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E10</episode-num>
+    <sub-title>Vingança de 600 Anos</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x10A.mp4</file>
       <file block="b">Shaman-King-01x10B.mp4</file>
@@ -9611,6 +9691,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E11</episode-num>
+    <sub-title>Haru Same</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x11A.mp4</file>
       <file block="b">Shaman-King-01x11B.mp4</file>
@@ -9619,6 +9700,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E12</episode-num>
+    <sub-title>Rago, A estrela Guia</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x12A.mp4</file>
       <file block="b">Shaman-King-01x12B.mp4</file>
@@ -9627,6 +9709,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E13</episode-num>
+    <sub-title>O Grande Espírito</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x13A.mp4</file>
       <file block="b">Shaman-King-01x13B.mp4</file>
@@ -9635,6 +9718,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E14</episode-num>
+    <sub-title>A Luta dos Shamans</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x14A.mp4</file>
       <file block="b">Shaman-King-01x14B.mp4</file>
@@ -9643,6 +9727,7 @@
 
   <programme progid="shaman-king">
     <episode-num>S01E15</episode-num>
+    <sub-title>Os esqueletos assassinos</sub-title>
     <video-files>
       <file block="a">Shaman-King-01x15A.mp4</file>
       <file block="b">Shaman-King-01x15B.mp4</file>
@@ -10039,6 +10124,26 @@
       <file block="a">Shaman-King-01x64A.mp4</file>
       <file block="b">Shaman-King-01x64B.mp4</file>
     </video-files>
+  </programme>
+
+  <programme progid="um-conto-de-natal">
+    <episode-num>S01E01</episode-num>
+    <sub-title>Filme Completo</sub-title>
+  </programme>
+
+  <programme progid="o-desejo-do-patinho-feio">
+    <episode-num>S01E01</episode-num>
+    <sub-title>Filme Completo</sub-title>
+  </programme>
+
+  <programme progid="o-natal-do-riquinho">
+    <episode-num>S01E01</episode-num>
+    <sub-title>Filme Completo</sub-title>
+  </programme>
+
+  <programme progid="digimon-ao-redor-do-mundo">
+    <episode-num>S01E01</episode-num>
+    <sub-title>Filme Completo</sub-title>
   </programme>
 
 </catalog>
