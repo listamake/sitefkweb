@@ -178,7 +178,7 @@
     <weekday days="seg,ter,qua,qui,sex"/>
   </prog>
 
-  <prog id="the-tick" onair="yes" repeat="4" start="20260604">
+  <prog id="the-tick" onair="yes" repeat="4" start="20250604">
     <display-name lang="pt">The Tick</display-name>
     <desc lang="pt">Você consegue imaginar um super-herói azul com dois metros e meio de altura e quase 200 quilos? É o Tick, o mais corajoso dos nossos super-heróis.</desc>
     <category lang="pt">Série de Animação</category>
@@ -324,6 +324,7 @@
        <ass id="um-conto-de-natal"/>
        <ass id="o-natal-do-riquinho"/>
        <ass id="digimon-ao-redor-do-mundo"/>
+       <ass id="o-desejo-do-patinho-feio"/>
     </block>
   </prog>
 
@@ -817,7 +818,7 @@
       <show-series-title>yes</show-series-title>
       <show-episode-title>no</show-episode-title>
     </options>
-    <desc lang="pt">Dia 30: Merrick terá que revolver seu passado.</desc>
+    <desc lang="pt">Merrick terá que revolver seu passado.</desc>
     <category lang="pt">Especial</category>
     <rating system="CLASSIND">
       <value>A10</value>
@@ -1643,10 +1644,16 @@
     <file-prefix>cartaoazuldaamizade</file-prefix>
     <length units="minutes">30</length>
     <hour type="o" days="seg">173000</hour>
+    <block>
+       <ass id="digimon-3" eps="S03E20"/>
+    </block>
   </prog>
 
   <prog id="um-conto-de-natal" onair="yes" repeat="1" start="20261224">
     <display-name lang="pt">Um Conto de Natal</display-name>
+    <options>
+      <force-block-color>yes</force-block-color>
+    </options>
     <desc lang="pt">O que você faria se, em uma mesma noite, pudesse ver seus Natais passados, presentes e futuros?</desc>
     <category lang="pt">Movie</category>
     <rating system="CLASSIND">
@@ -1660,6 +1667,9 @@
 
   <prog id="o-desejo-do-patinho-feio" onair="yes" repeat="1" start="20261225">
     <display-name lang="pt">O Desejo Do Patinho Feio</display-name>
+    <options>
+      <force-block-color>yes</force-block-color>
+    </options>
     <desc lang="pt">O pequeno patinho Omar, que sofre rejeição por ser diferente e tem como desejo de Natal encontrar um lugar a que pertença e fazer amigos.</desc>
     <category lang="pt">Movie</category>
     <rating system="CLASSIND">
@@ -1681,11 +1691,58 @@
   </prog>
 
   <prog id="digimon-ao-redor-do-mundo" onair="yes" repeat="1" start="20261227">
-    <display-name lang="pt">Digimon: Ao Redor do Mundo</display-name>
+    <display-name lang="pt">Digimon ao Redor do Mundo</display-name>
     <desc lang="pt">Centenas de Digimons escaparam do Digimundo e invadiram o mundo real! Imperialdramon levará as Crianças Escolhidas a Nova York, México, Hong Kong, Paris, Moscou e Sydney para destruir as Torres de Poder e, assim, tentar voltar à normalidade... Será que eles conseguirão?</desc>
     <category lang="pt">Movie</category>
     <file-prefix>digimonaoredordomundo</file-prefix>
     <length units="minutes">120</length>
+  </prog>
+
+  <prog id="especial-de-natal" onair="yes" repeat="1" type="event" start="20261224">
+    <display-name lang="pt">Especial de Natal</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <category lang="pt">Especial</category>
+    <color>rgb(225, 29, 72);</color>
+    <file-prefix>especialdenatal</file-prefix>
+    <length units="minutes">120</length>
+    <hour type="o" days="qui">120000</hour>
+  </prog>
+
+  <prog id="sorriso-metalico" onair="yes" repeat="1">
+    <display-name lang="pt">Sorriso Metálico</display-name>
+    <desc lang="pt">Sharon adora estar com seus amigos, se divertir e se apaixonar por todo garoto que conhece... por que justo agora ela teve que colocar aparelho?</desc>
+    <rating system="CLASSIND">
+      <value>A6</value>
+    </rating>
+    <icon src="https://www.itu.com.br/img/conteudo/19755.jpg" />
+    <file-prefix>sorrisometalico</file-prefix>
+    <length units="minutes">30</length>
+  </prog>
+
+  <prog id="the-tick-espelho" onair="yes" repeat="4" type="mirror">
+    <display-name lang="pt">The Tick</display-name>
+    <desc lang="pt">Você consegue imaginar um super-herói azul com dois metros e meio de altura e quase 200 quilos? É o Tick, o mais corajoso dos nossos super-heróis.</desc>
+    <category lang="pt">Série de Animação</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <icon src="https://images.mubicdn.net/images/film/275086/cache-573196-1639228366/image-w1280.jpg" />
+    <file-prefix>thetickespelho</file-prefix>
+    <length units="minutes">30</length>
+    <date start="20260604">
+      <hour type="o" days="ter,qui">133000</hour>
+      <hour type="r" days="ter,qui">160000</hour>
+      <hour type="r" days="ter,qui">200000</hour>
+      <hour type="r" days="qua,sex">000000</hour>
+      <hour type="r" days="qua,sex">033000</hour>
+      <hour type="r" days="qua,sex">073000</hour>
+    </date>
+    <block>
+       <ass id="the-tick" eps="S01E01-S02E05, S02E11-S03E05"/>
+    </block>
   </prog>
 
   <programme progid="digimon">
@@ -5765,6 +5822,15 @@
   </programme>
 
   <programme progid="the-tick">
+    <episode-num>S02E10</episode-num>
+    <sub-title>O Tick vs Papai Noel</sub-title>
+    <video-files>
+      <file block="a">Tick-02x10A.mp4</file>
+      <file block="b">Tick-02x10B.mp4</file>
+    </video-files>
+  </programme>
+
+  <programme progid="the-tick">
     <episode-num>S02E11</episode-num>
     <sub-title>O Tick contra o grande nada.</sub-title>
     <video-files>
@@ -8569,6 +8635,15 @@
     </video-files>
   </programme>
 
+  <programme progid="eek-o-gato">
+    <episode-num>S02E27</episode-num>
+    <sub-title>Um Natal inesquecível</sub-title>
+    <video-files>
+      <file block="a">Eek! The Cat-02x27A.mp4</file>
+      <file block="b">Eek! The Cat-02x27B.mp4</file>
+    </video-files>
+  </programme>
+
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E01</episode-num>
     <sub-title>Caçadores do Suporte Perdidos</sub-title>
@@ -10144,6 +10219,15 @@
   <programme progid="digimon-ao-redor-do-mundo">
     <episode-num>S01E01</episode-num>
     <sub-title>Filme Completo</sub-title>
+  </programme>
+
+  <programme progid="sorriso-metalico">
+    <episode-num>S01E17</episode-num>
+    <sub-title>Anjos entre nós.</sub-title>
+    <video-files>
+      <file block="a">Sorriso-Metalico-01x17A.mp4</file>
+      <file block="b">Sorriso-Metalico-01x17A.mp4</file>
+    </video-files>
   </programme>
 
 </catalog>
