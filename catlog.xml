@@ -885,11 +885,11 @@
     <weekday days="seg,qua,sex"/>
   </prog>
 
-  <prog id="power-rangers-ranger-vermelho" onair="yes" repeat="1" type="event" start="20260909">
+  <prog id="power-rangers-ranger-vermelho" onair="yes" repeat="1" type="event" start="20261211">
     <display-name lang="pt">Os Rangers Vermelho</display-name>
     <options>
       <show-series-title>yes</show-series-title>
-      <show-episode-title>yes</show-episode-title>
+      <show-episode-title>no</show-episode-title>
     </options>
     <desc lang="pt">O mundo está em perigo. Os Rangers conseguirá salvá-lo ?</desc>
     <category lang="pt">Especial</category>
@@ -1062,11 +1062,11 @@
     </block>
   </prog>
 
-  <prog id="o-lendario-domador" onair="yes" repeat="1" type="event" start="20260930">
+  <prog id="o-lendario-domador" onair="yes" repeat="1" type="event" start="20261210">
     <display-name lang="pt">O Lendário Domador</display-name>
     <options>
       <show-series-title>yes</show-series-title>
-      <show-episode-title>yes</show-episode-title>
+      <show-episode-title>no</show-episode-title>
     </options>
     <desc lang="pt">Após desaparecimento ele reaparece.</desc>
     <category lang="pt">Especial</category>
@@ -1709,6 +1709,10 @@
     <file-prefix>especialdenatal</file-prefix>
     <length units="minutes">120</length>
     <hour type="o" days="qui">120000</hour>
+    <block>
+       <ass id="sorriso-metalico" eps="S01E17"/>
+       <ass id="os-padrinhos-magicos" eps="S01E07"/>
+    </block>
   </prog>
 
   <prog id="sorriso-metalico" onair="yes" repeat="1">
@@ -1742,6 +1746,27 @@
     </date>
     <block>
        <ass id="the-tick" eps="S01E01-S02E05, S02E11-S03E05"/>
+    </block>
+  </prog>
+
+  <prog id="mushrambo-o-lendario-samurai" onair="yes" repeat="1" type="event" start="20261204">
+    <display-name lang="pt">Mushrambo o Lendário Samurai</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <desc lang="pt">Mushra desperta um novo poder.</desc>
+    <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <color>rgb(225, 29, 72);</color>
+    <icon src="https://images.plex.tv/photo?size=large-1920&amp;scale=1&amp;url=https%3A%2F%2Fmetadata-static.plex.tv%2Fd%2Fgracenote%2Fdd86e0f45f6b11a53dd7c04931aac35c.jpg" />
+    <file-prefix>mushramboolendariosamurai</file-prefix>
+    <length units="minutes">30</length>
+    <hour type="o" days="sex">183000</hour>
+    <block>
+       <ass id="shinzo" eps="S01E10"/>
     </block>
   </prog>
 
@@ -5656,6 +5681,7 @@
 
   <programme progid="contos-da-cripta">
     <episode-num>S02E11</episode-num>
+    <sub-title>Chuck e Melvin e o Pé de Feijão</sub-title>
     <video-files>
       <file block="a">Contos-Cripta-02x11A.mp4</file>
       <file block="b">Contos-Cripta-02x11B.mp4</file>
@@ -5664,6 +5690,7 @@
 
   <programme progid="contos-da-cripta">
     <episode-num>S02E12</episode-num>
+    <sub-title>O Expresso da Transilvânia</sub-title>
     <video-files>
       <file block="a">Contos-Cripta-02x12A.mp4</file>
       <file block="b">Contos-Cripta-02x12B.mp4</file>
@@ -7671,6 +7698,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E23</episode-num>
+    <sub-title>Avançando Contra o Vento</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-23A.mp4</file>
       <file block="b">Digi-Tamers-23B.mp4</file>
@@ -7679,6 +7707,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E24</episode-num>
+    <sub-title>A Partida para o Digimundo</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-24A.mp4</file>
       <file block="b">Digi-Tamers-24B.mp4</file>
@@ -7687,6 +7716,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E25</episode-num>
+    <sub-title>No Digimundo</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-25A.mp4</file>
       <file block="b">Digi-Tamers-25B.mp4</file>
@@ -7695,6 +7725,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E26</episode-num>
+    <sub-title>O Vale dos Ventos</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-26A.mp4</file>
       <file block="b">Digi-Tamers-26B.mp4</file>
@@ -7703,6 +7734,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E27</episode-num>
+    <sub-title>Belzebumon o Rei das Trevas</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-27A.mp4</file>
       <file block="b">Digi-Tamers-27B.mp4</file>
@@ -7711,6 +7743,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E28</episode-num>
+    <sub-title>O Domador Lendário</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-28A.mp4</file>
       <file block="b">Digi-Tamers-28B.mp4</file>
@@ -8362,6 +8395,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E08</episode-num>
+    <sub-title>O Tremor</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-08A.mp4</file>
       <file block="b">PR-Galaxy-08B.mp4</file>
@@ -8370,6 +8404,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E09</episode-num>
+    <sub-title>O Defensor Magna</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-09A.mp4</file>
       <file block="b">PR-Galaxy-09B.mp4</file>
@@ -8378,6 +8413,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E10</episode-num>
+    <sub-title>Em Busca do Girassol</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-10A.mp4</file>
       <file block="b">PR-Galaxy-10B.mp4</file>
@@ -8386,6 +8422,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E11</episode-num>
+    <sub-title>Congelamento</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-11A.mp4</file>
       <file block="b">PR-Galaxy-11B.mp4</file>
@@ -8394,6 +8431,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E12</episode-num>
+    <sub-title>O Surgimento das Luzes de Orion</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-12A.mp4</file>
       <file block="b">PR-Galaxy-12B.mp4</file>
@@ -8402,6 +8440,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E13</episode-num>
+    <sub-title>A Volta das Luzes</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-13A.mp4</file>
       <file block="b">PR-Galaxy-13B.mp4</file>
@@ -8410,6 +8449,7 @@
 
   <programme progid="power-rangers-na-galaxia-perdida">
     <episode-num>S01E14</episode-num>
+    <sub-title>Ataque de Tubarões</sub-title>
     <video-files>
       <file block="a">PR-Galaxy-14A.mp4</file>
       <file block="b">PR-Galaxy-14B.mp4</file>
@@ -8750,6 +8790,15 @@
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x13A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x13B.mp4</file>
+    </video-files>
+  </programme>
+
+  <programme progid="os-padrinhos-magicos">
+    <episode-num>S01E07</episode-num>
+    <sub-title>Natal Todos os Dias</sub-title>
+    <video-files>
+      <file block="a">Os Padrinhos Mágicos_ 01x07A.mp4</file>
+      <file block="b">Os Padrinhos Mágicos_ 01x07B.mp4</file>
     </video-files>
   </programme>
 
