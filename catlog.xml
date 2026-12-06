@@ -1770,6 +1770,27 @@
     </block>
   </prog>
 
+  <prog id="o-surgimento-das-luzes-de-orion" onair="yes" repeat="1" type="event" start="20261210">
+    <display-name lang="pt">O Surgimento das Luzes de Orion</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <desc lang="pt">O monstro Destruxo cria um campo de força na colônia.</desc>
+    <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <color>rgb(225, 29, 72);</color>
+    <icon src="https://m.media-amazon.com/images/M/MV5BMTc2MDIxNTI0NV5BMl5BanBnXkFtZTgwMTkxOTc3MjE@._V1_QL75_UX800_.jpg" />
+    <file-prefix>osurgimentodasluzesdeorion</file-prefix>
+    <length units="minutes">30</length>
+    <hour type="o" days="qui">143000</hour>
+    <block>
+       <ass id="power-rangers-na-galaxia-perdida" eps="S01E12"/>
+    </block>
+  </prog>
+
   <programme progid="digimon">
     <episode-num>S01E01</episode-num>
     <sub-title>Férias de Verão</sub-title>
