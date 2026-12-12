@@ -58,7 +58,7 @@
     <weekday days="seg,ter,qua,qui,sex"/>
   </prog>
 
-  <prog id="patlabor" onair="yes" repeat="3" start="20260722">
+  <prog id="patlabor" onair="yes" repeat="2" start="20260722">
     <display-name lang="pt">Patlabor</display-name>
     <desc lang="pt">Essa série animada de ficção científica mostra as aventuras dos “Labors”, robôs gigantes que são usados como ferramentas na construção civil e até mesmo como apoio à polícia no cumprimento da lei.</desc>
     <rating system="CLASSIND">
@@ -129,7 +129,7 @@
     <weekday days="seg,qua,sex"/>
   </prog>
 
-  <prog id="super-pig" onair="yes" repeat="3" start="20260720">
+  <prog id="super-pig" onair="yes" repeat="5" start="20260720">
     <display-name lang="pt">Super Pig</display-name>
     <desc lang="pt">Descubra como uma garota normal adquire super poderes de um porquinho mágico.</desc>
     <category lang="pt">Série de Animação</category>
@@ -147,7 +147,7 @@
     <weekday days="seg,ter,qua,qui,sex"/>
   </prog>
 
-  <prog id="oggy-e-as-baratas" onair="yes" repeat="6" start="20260706">
+  <prog id="oggy-e-as-baratas" onair="yes" repeat="8" start="20260706">
     <display-name lang="pt">Oggy e as Baratas</display-name>
     <desc lang="pt">O maior problema de Oggy são três baratas, cujo único objetivo é fazer com que sua vida se torne um pesadelo.</desc>
     <rating system="CLASSIND">
@@ -886,18 +886,21 @@
   </prog>
 
   <prog id="power-rangers-ranger-vermelho" onair="yes" repeat="1" type="event" start="20261211">
-    <display-name lang="pt">Os Rangers Vermelho</display-name>
+    <display-name lang="pt">Power Domingo: Os Rangers Vermelho</display-name>
     <options>
       <show-series-title>yes</show-series-title>
       <show-episode-title>no</show-episode-title>
     </options>
     <desc lang="pt">O mundo está em perigo. Os Rangers conseguirá salvá-lo ?</desc>
     <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
     <color>rgb(225, 29, 72);</color>
     <icon src="https://i.ytimg.com/vi/-cHadutGIRA/maxresdefault.jpg" />
     <file-prefix>powerrangersrangervermelho</file-prefix>
     <length units="minutes">30</length>
-    <hour type="o" days="qua,sex">143000</hour>
+    <hour type="o" days="dom">160000</hour>
     <block>
        <ass id="power-rangers-forca-animal" eps="S01E34"/>
     </block>
@@ -1707,11 +1710,14 @@
     <category lang="pt">Especial</category>
     <color>rgb(225, 29, 72);</color>
     <file-prefix>especialdenatal</file-prefix>
-    <length units="minutes">120</length>
+    <length units="minutes">180</length>
     <hour type="o" days="qui">120000</hour>
     <block>
        <ass id="sorriso-metalico" eps="S01E17"/>
        <ass id="os-padrinhos-magicos" eps="S01E07"/>
+       <ass id="eek-o-gato" eps="S02E27"/>
+       <ass id="the-tick" eps="S02E10"/>
+       <ass id="o-mundo-de-bobby" eps="S01E01"/>
     </block>
   </prog>
 
@@ -1806,6 +1812,27 @@
     <hour type="o" days="ter">140000</hour>
     <block>
        <ass id="o-incrivel-hulk" eps="S01E04"/>
+    </block>
+  </prog>
+
+  <prog id="a-roupa-alienigena" onair="yes" repeat="1" type="event" start="20261216">
+    <display-name lang="pt">A Roupa Alienígena</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <desc lang="pt">Peter Parker entra em contato com o simbionte.</desc>
+    <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>AL</value>
+    </rating>
+    <color>rgb(225, 29, 72);</color>
+    <icon src="https://static.wikia.nocookie.net/marveldatabase/images/c/cc/Peter_Parker_%28Earth-92131%29_and_Venom_%28Symbiote%29_%28Earth-92131%29_from_Spider-Man_%281994_animated_series%29_Season_1_8_002.png/revision/latest?cb=20231004104816" />
+    <file-prefix>aroupaalienigena</file-prefix>
+    <length units="minutes">30</length>
+    <hour type="o" days="qua">143000</hour>
+    <block>
+       <ass id="homem-aranha" eps="S01E08"/>
     </block>
   </prog>
 
@@ -8770,6 +8797,7 @@
 
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E06</episode-num>
+    <sub-title>O Enxame Crescente</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x06A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x06B.mp4</file>
@@ -8778,6 +8806,7 @@
 
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E07</episode-num>
+    <sub-title>Os Bons e Velhos Tempos</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x07A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x07B.mp4</file>
@@ -8786,6 +8815,7 @@
 
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E08</episode-num>
+    <sub-title>A Maldição das Mamães</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x08A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x08B.mp4</file>
@@ -8794,6 +8824,7 @@
 
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E09</episode-num>
+    <sub-title>Gol!</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x09A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x09B.mp4</file>
@@ -8801,15 +8832,8 @@
   </programme>
 
   <programme progid="moville-e-seus-misterios">
-    <episode-num>S01E10</episode-num>
-    <video-files>
-      <file block="a">Moville e Seus Mistérios-01x10A.mp4</file>
-      <file block="b">Moville e Seus Mistérios-01x10B.mp4</file>
-    </video-files>
-  </programme>
-
-  <programme progid="moville-e-seus-misterios">
     <episode-num>S01E11</episode-num>
+    <sub-title>O Vizinho Anormal</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x11A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x11B.mp4</file>
@@ -8818,6 +8842,7 @@
 
   <programme progid="moville-e-seus-misterios">
     <episode-num>S01E12</episode-num>
+    <sub-title>Um Anjinho Apaixonado</sub-title>
     <video-files>
       <file block="a">Moville e Seus Mistérios-01x12A.mp4</file>
       <file block="b">Moville e Seus Mistérios-01x12B.mp4</file>
