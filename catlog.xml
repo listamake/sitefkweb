@@ -1720,7 +1720,7 @@
     <desc lang="pt">Entramos no clima de natal e você vai perde ?</desc>
     <category lang="pt">Especial</category>
     <color>rgb(225, 29, 72);</color>
-    <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXVR1LVUmjiXZwWHBD_t7P5azFFQpNsjtUgv4Yi5CcPSEMLSmHUoaYxkXeslKq470tBloxnbulipZvXuRE34c8UgZk3xhEGqey4b03sSfllzgaA0xnljY-EuhKikPZwoh99-8MFPF50wixd2oGVZAKw3Fv0AzBgDMe9A3xFtvkhQgxWofnPH8hwFdtJICv/s320/promonat.gif" />
+    <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeZz4gGe_hlZnTr_KK04VubaAlqvUBUKHM6eYpHw3HKBKAYggjID6S5uDp27s7m-SY2S3fkZCAJNhopXbDTewvLiqvcY9iTU_fMVYSIDS4QYLMhwQw9dmMDRkXamwPtHM4rGTZdYKl3ck_HBTcKoK_lViZfYWZHjS0bTGNyyv-C1hQv2awQOdk-pwhNd_e/s320/promonat1.gif" />
     <file-prefix>especialdenatal</file-prefix>
     <length units="minutes">180</length>
     <hour type="o" days="qui">120000</hour>
