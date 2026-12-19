@@ -1145,20 +1145,23 @@
     </block>
   </prog>
 
-  <prog id="beelzemon-vs-dukemon" onair="yes" repeat="1" type="event" start="20261012">
+  <prog id="beelzemon-vs-dukemon" onair="yes" repeat="1" type="event" start="20261022">
     <display-name lang="pt">Beelzemon Vs. Dukemon</display-name>
     <options>
       <show-series-title>yes</show-series-title>
-      <show-episode-title>yes</show-episode-title>
+      <show-episode-title>no</show-episode-title>
     </options>
     <desc lang="pt">Luz e Escuridão se enfrentam</desc>
     <desc-snippet lang="pt">Luz e Escuridão se enfrentam</desc-snippet>
     <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A12</value>
+    </rating>
     <color>rgb(225, 29, 72);</color>
     <icon src="https://static.wikia.nocookie.net/digimon/images/7/75/List_of_Digimon_Tamers_episodes_36.jpg/revision/latest?cb=20090905191138" />
     <file-prefix>beelzemonvsdukemon</file-prefix>
     <length units="minutes">30</length>
-    <hour type="o" days="seg">173000</hour>
+    <hour type="o" days="ter">173000</hour>
     <block>
        <ass id="digimon-3" eps="S03E36"/>
     </block>
@@ -1232,6 +1235,7 @@
 
   <prog id="power-rangers-zeo" onair="yes" repeat="1">
     <display-name lang="pt">Power Rangers Zeo</display-name>
+    <desc lang="pt">Os heróis atingem velocidade máxima como Power Rangers Turbo — graças a um novo poder turbo, velocidade turbo e veículos de velocidade turbo com os quais lutam contra Divatox, uma amarga e impiedosa pirata espacial obcecada em dominar o planeta Terra.</desc>
     <rating system="CLASSIND">
       <value>10</value>
     </rating>
@@ -1670,6 +1674,7 @@
     <file-prefix>umcontodenatal</file-prefix>
     <length units="minutes">90</length>
     <hour type="o" days="qui">190000</hour>
+    <hour type="r" days="sex">073000</hour>
   </prog>
 
   <prog id="o-desejo-do-patinho-feio" onair="yes" repeat="1" start="20261225">
@@ -1686,6 +1691,7 @@
     <file-prefix>odesejodopatinhofeio</file-prefix>
     <length units="minutes">90</length>
     <hour type="o" days="sex">190000</hour>
+    <hour type="r" days="sab">073000</hour>
   </prog>
 
   <prog id="o-natal-do-riquinho" onair="yes" repeat="1" start="20261220">
@@ -1711,17 +1717,21 @@
       <show-series-title>yes</show-series-title>
       <show-episode-title>no</show-episode-title>
     </options>
+    <desc lang="pt">Entramos no clima de natal e você vai perde ?</desc>
     <category lang="pt">Especial</category>
     <color>rgb(225, 29, 72);</color>
+    <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXVR1LVUmjiXZwWHBD_t7P5azFFQpNsjtUgv4Yi5CcPSEMLSmHUoaYxkXeslKq470tBloxnbulipZvXuRE34c8UgZk3xhEGqey4b03sSfllzgaA0xnljY-EuhKikPZwoh99-8MFPF50wixd2oGVZAKw3Fv0AzBgDMe9A3xFtvkhQgxWofnPH8hwFdtJICv/s320/promonat.gif" />
     <file-prefix>especialdenatal</file-prefix>
     <length units="minutes">180</length>
     <hour type="o" days="qui">120000</hour>
+    <hour type="r" days="sex">090000</hour>
     <block>
        <ass id="sorriso-metalico" eps="S01E17"/>
-       <ass id="os-padrinhos-magicos" eps="S01E07"/>
-       <ass id="eek-o-gato" eps="S02E27"/>
-       <ass id="the-tick" eps="S02E10"/>
        <ass id="o-mundo-de-bobby" eps="S01E01"/>
+       <ass id="as-aventuras-de-oliver-twist" eps="S01E25"/>
+       <ass id="the-tick" eps="S02E10"/>
+       <ass id="pica-pau" eps="S03E14"/>
+       <ass id="the-story-keepers" eps="S01E07"/>
     </block>
   </prog>
 
@@ -1834,7 +1844,7 @@
     <icon src="https://static.wikia.nocookie.net/marveldatabase/images/c/cc/Peter_Parker_%28Earth-92131%29_and_Venom_%28Symbiote%29_%28Earth-92131%29_from_Spider-Man_%281994_animated_series%29_Season_1_8_002.png/revision/latest?cb=20231004104816" />
     <file-prefix>aroupaalienigena</file-prefix>
     <length units="minutes">30</length>
-    <hour type="o" days="qua">143000</hour>
+    <hour type="o" days="qua">140000</hour>
     <block>
        <ass id="homem-aranha" eps="S01E08"/>
     </block>
@@ -1856,6 +1866,70 @@
     <hour type="r" days="seg,ter,qui">043000</hour>
     <hour type="r" days="seg,ter,qui">083000</hour>
     <weekday days="seg,qua,sex"/>
+  </prog>
+
+  <prog id="power-rangers-dino-trovao" onair="yes" repeat="1">
+    <display-name lang="pt">Power Rangers: Dino Trovão</display-name>
+    <desc lang="pt">O perigo ronda novamente e Tommy recrutará os três jovens, Conner, Kira e Ethan, revelará a eles o segredo dos Power Rangers e os tornará os novos defensores da Terra que terão um poder nunca visto antes: o poder dos dinossauros!</desc>
+    <file-prefix>powerrangersdinotrovao</file-prefix>
+    <length units="minutes">30</length>
+  </prog>
+
+  <prog id="os-gatos-samurai-pizza" onair="yes" repeat="1">
+    <display-name lang="pt">Os Gatos Samurai Pizza</display-name>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <file-prefix>osgatossamuraipizza</file-prefix>
+    <length units="minutes">30</length>
+  </prog>
+
+  <prog id="the-story-keepers" onair="yes" repeat="1">
+    <display-name lang="pt">The Story Keepers</display-name>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <file-prefix>thestorykeepers</file-prefix>
+    <length units="minutes">30</length>
+  </prog>
+
+  <prog id="pica-pau" onair="yes" repeat="1">
+    <display-name lang="pt">Pica-Pau</display-name>
+    <rating system="CLASSIND">
+      <value>AL</value>
+    </rating>
+    <file-prefix>picapau</file-prefix>
+    <length units="minutes">30</length>
+  </prog>
+
+  <prog id="especial-de-natal-2" onair="yes" repeat="1" type="event" start="20261225">
+    <display-name lang="pt">Especial de Natal</display-name>
+    <options>
+      <show-series-title>yes</show-series-title>
+      <show-episode-title>no</show-episode-title>
+    </options>
+    <desc lang="pt">A Festa continua nesse feriadão!</desc>
+    <category lang="pt">Especial</category>
+    <color>rgb(225, 29, 72);</color>
+    <file-prefix>especialdenatal</file-prefix>
+    <length units="minutes">120</length>
+    <hour type="o" days="sex">123000</hour>
+    <hour type="r" days="sab">090000</hour>
+    <block>
+       <ass id="os-padrinhos-magicos" eps="S01E07"/>
+       <ass id="os-gatos-samurai-pizza"/>
+       <ass id="eek-o-gato" eps="S02E27"/>
+       <ass id="pica-pau" eps="S01E25"/>
+    </block>
+  </prog>
+
+  <prog id="as-aventuras-de-oliver-twist" onair="yes" repeat="1">
+    <display-name lang="pt">As aventuras de Oliver Twist</display-name>
+    <rating system="CLASSIND">
+      <value>AL</value>
+    </rating>
+    <file-prefix>asaventurasdeolivertwist</file-prefix>
+    <length units="minutes">30</length>
   </prog>
 
   <programme progid="digimon">
@@ -10645,6 +10719,31 @@
       <file block="a">PR-Tempestade-35A.mp4</file>
       <file block="b">PR-Tempestade-35B.mp4</file>
     </video-files>
+  </programme>
+
+  <programme progid="os-gatos-samurai-pizza">
+    <episode-num>S01E47</episode-num>
+    <sub-title>O Queijão que estragou o natal.</sub-title>
+  </programme>
+
+  <programme progid="the-story-keepers">
+    <episode-num>S01E07</episode-num>
+  </programme>
+
+  <programme progid="pica-pau">
+    <episode-num>S01E25</episode-num>
+  </programme>
+
+  <programme progid="pica-pau">
+    <episode-num>S03E14</episode-num>
+    <video-files>
+      <file block="a">O-Novo-Pica-Pau-03x14A.mp4</file>
+      <file block="b">O-Novo-Pica-Pau-03x14B.mp4</file>
+    </video-files>
+  </programme>
+
+  <programme progid="as-aventuras-de-oliver-twist">
+    <episode-num>S01E25</episode-num>
   </programme>
 
 </catalog>
