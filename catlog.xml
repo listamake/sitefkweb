@@ -7977,6 +7977,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E36</episode-num>
+    <sub-title>Dukemon contra Belzebumon</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-36A.mp4</file>
       <file block="b">Digi-Tamers-36B.mp4</file>
@@ -7985,6 +7986,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E37</episode-num>
+    <sub-title>A Batanha contra Sutsemon</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-37A.mp4</file>
       <file block="b">Digi-Tamers-37B.mp4</file>
@@ -7993,6 +7995,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E38</episode-num>
+    <sub-title>A Verdadeira Ameaça</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-38A.mp4</file>
       <file block="b">Digi-Tamers-38B.mp4</file>
@@ -8001,6 +8004,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E39</episode-num>
+    <sub-title>A Digievolução de Sakuyamon</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-39A.mp4</file>
       <file block="b">Digi-Tamers-39B.mp4</file>
@@ -8009,6 +8013,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E40</episode-num>
+    <sub-title>A Evolução Brilhante</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-40A.mp4</file>
       <file block="b">Digi-Tamers-40B.mp4</file>
@@ -8035,6 +8040,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E43</episode-num>
+    <sub-title>O Retorno de Belzebumon</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-43A.mp4</file>
       <file block="b">Digi-Tamers-43B.mp4</file>
@@ -8043,6 +8049,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E44</episode-num>
+    <sub-title>O Mensageiro do Digimundo</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-44A.mp4</file>
       <file block="b">Digi-Tamers-44B.mp4</file>
@@ -8051,6 +8058,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E45</episode-num>
+    <sub-title>Enfrentando o Matador</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-45A.mp4</file>
       <file block="b">Digi-Tamers-45B.mp4</file>
@@ -8059,6 +8067,7 @@
 
   <programme progid="digimon-3">
     <episode-num>S03E46</episode-num>
+    <sub-title>Surgi Justimon</sub-title>
     <video-files>
       <file block="a">Digi-Tamers-46A.mp4</file>
       <file block="b">Digi-Tamers-46B.mp4</file>
