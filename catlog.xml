@@ -1911,6 +1911,7 @@
     <desc lang="pt">A Festa continua nesse feriadão!</desc>
     <category lang="pt">Especial</category>
     <color>rgb(225, 29, 72);</color>
+    <icon src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeZz4gGe_hlZnTr_KK04VubaAlqvUBUKHM6eYpHw3HKBKAYggjID6S5uDp27s7m-SY2S3fkZCAJNhopXbDTewvLiqvcY9iTU_fMVYSIDS4QYLMhwQw9dmMDRkXamwPtHM4rGTZdYKl3ck_HBTcKoK_lViZfYWZHjS0bTGNyyv-C1hQv2awQOdk-pwhNd_e/s320/promonat1.gif" />
     <file-prefix>especialdenatal</file-prefix>
     <length units="minutes">120</length>
     <hour type="o" days="sex">123000</hour>
@@ -1930,6 +1931,27 @@
     </rating>
     <file-prefix>asaventurasdeolivertwist</file-prefix>
     <length units="minutes">30</length>
+  </prog>
+
+  <prog id="the-tick-espelho-especial" onair="yes" repeat="1" type="mirror">
+    <display-name lang="pt">The Tick - Especial</display-name>
+    <desc lang="pt">Você consegue imaginar um super-herói azul com dois metros e meio de altura e quase 200 quilos? É o Tick, o mais corajoso dos nossos super-heróis.</desc>
+    <category lang="pt">Série de Animação</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <icon src="https://images.mubicdn.net/images/film/275086/cache-573196-1639228366/image-w1280.jpg" />
+    <file-prefix>thetickespelhoespelho</file-prefix>
+    <length units="minutes">30</length>
+    <date start="20261225">
+      <hour type="o" days="qui">160000</hour>
+      <hour type="r" days="qui">200000</hour>
+      <hour type="r" days="sex">000000</hour>
+      <hour type="r" days="sex">033000</hour>
+    </date>
+    <block>
+       <ass id="the-tick" eps="S02E10"/>
+    </block>
   </prog>
 
   <programme progid="digimon">
