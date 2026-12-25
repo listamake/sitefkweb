@@ -1707,6 +1707,7 @@
     <display-name lang="pt">Digimon ao Redor do Mundo</display-name>
     <desc lang="pt">Centenas de Digimons escaparam do Digimundo e invadiram o mundo real! Imperialdramon levará as Crianças Escolhidas a Nova York, México, Hong Kong, Paris, Moscou e Sydney para destruir as Torres de Poder e, assim, tentar voltar à normalidade... Será que eles conseguirão?</desc>
     <category lang="pt">Movie</category>
+    <icon src="https://s1.zerochan.net/Digimon.Adventure.600.389374.jpg" />
     <file-prefix>digimonaoredordomundo</file-prefix>
     <length units="minutes">120</length>
   </prog>
@@ -1951,6 +1952,26 @@
     </date>
     <block>
        <ass id="the-tick" eps="S02E10"/>
+    </block>
+  </prog>
+
+  <prog id="estreia-power-rangers-a-tempestade-ninja" onair="yes" repeat="1" type="event" start="20261228">
+    <display-name lang="pt">Estreia: Power Rangers: A Tempestade Ninja</display-name>
+    <options>
+      <show-series-title>no</show-series-title>
+      <show-episode-title>yes</show-episode-title>
+    </options>
+    <desc lang="pt">Vem aí os novos Rangers!</desc>
+    <category lang="pt">Especial</category>
+    <rating system="CLASSIND">
+      <value>A10</value>
+    </rating>
+    <color>rgb(225, 29, 72);</color>
+    <icon src="https://resizing.flixster.com/DyezWCtmTQsLhfnlKCLlfQsvEdI=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p2931648_e_h9_aa.jpg" />
+    <file-prefix>estreiapowerrangersatempestadeninja</file-prefix>
+    <length units="minutes">30</length>
+    <block>
+       <ass id="power-rangers-a-tempestade-ninja" eps="S01E01"/>
     </block>
   </prog>
 
