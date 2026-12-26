@@ -1956,7 +1956,7 @@
   </prog>
 
   <prog id="estreia-power-rangers-a-tempestade-ninja" onair="yes" repeat="1" type="event" start="20261228">
-    <display-name lang="pt">Estreia: Power Rangers: A Tempestade Ninja</display-name>
+    <display-name lang="pt">Estreia: A Tempestade Ninja</display-name>
     <options>
       <show-series-title>no</show-series-title>
       <show-episode-title>yes</show-episode-title>
